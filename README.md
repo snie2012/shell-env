@@ -1,4 +1,4 @@
-# dotfiles
+# shell-env
 
 My terminal setup — version-controlled and reproducible on any machine.
 
@@ -17,15 +17,15 @@ My terminal setup — version-controlled and reproducible on any machine.
 ## Install
 
 ```bash
-git clone https://github.com/snie2012/dotfiles.git ~/dotfiles
-bash ~/dotfiles/install.sh
+git clone https://github.com/snie2012/shell-env.git ~/Projects/shell-env
+bash ~/Projects/shell-env/install.sh
 ```
 
 That's it. The script will:
 1. Install Homebrew (if missing)
 2. Install all packages via `brew install`
-3. Symlink `~/dotfiles/config/starship.toml` → `~/.config/starship.toml`
-4. Append `source ~/dotfiles/zshrc` to `~/.zshrc`
+3. Symlink `~/Projects/shell-env/config/starship.toml` → `~/.config/starship.toml`
+4. Append `source ~/Projects/shell-env/zshrc` to `~/.zshrc`
 
 ## After install
 
@@ -45,6 +45,6 @@ source ~/.zshrc
 
 ## Design
 
-- `~/dotfiles/zshrc` — portable zsh additions only (history, aliases, plugins, starship init).
+- `~/Projects/shell-env/zshrc` — portable zsh additions only (history, aliases, plugins, starship init).
   Sourced by `~/.zshrc`, which retains machine-specific blocks like `conda init`.
-- `~/dotfiles/config/starship.toml` — symlinked to `~/.config/starship.toml`.
+- `~/Projects/shell-env/config/starship.toml` — symlinked to `~/.config/starship.toml`.
