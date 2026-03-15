@@ -1,0 +1,64 @@
+# Starship prompt config — clean, informative, fast
+
+format = """
+$directory\
+$git_branch\
+$git_status\
+$python\
+$nodejs\
+$rust\
+$fill\
+$cmd_duration\
+$line_break\
+$conda$character"""
+
+# Show full path only when deep (truncate otherwise)
+[directory]
+truncation_length = 4
+truncate_to_repo = true
+style = "bold blue"
+
+[git_branch]
+symbol = " "
+style = "bold purple"
+
+[git_status]
+style = "bold red"
+ahead = "⇡${count}"
+behind = "⇣${count}"
+diverged = "⇕⇡${ahead_count}⇣${behind_count}"
+modified = "!${count}"
+staged = "+${count}"
+untracked = "?${count}"
+deleted = "✘${count}"
+
+[conda]
+symbol = ""
+style = "bold green"
+format = "($symbol[$environment](bold green)) "
+ignore_base = false
+
+[python]
+symbol = " "
+style = "bold yellow"
+detect_files = ["requirements.txt", "pyproject.toml", "setup.py", ".python-version", "Pipfile"]
+
+[nodejs]
+symbol = " "
+style = "bold green"
+
+[rust]
+symbol = " "
+style = "bold red"
+
+[cmd_duration]
+min_time = 2_000       # only show if command took >2s
+style = "bold yellow"
+format = "[ $duration]($style) "
+
+[fill]
+symbol = " "
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
