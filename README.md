@@ -13,6 +13,7 @@ My terminal setup — version-controlled and reproducible on any machine.
 | [bat](https://github.com/sharkdp/bat) | `cat` with syntax highlighting |
 | [zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) | Fish-style history suggestions |
 | [zsh-syntax-highlighting](https://github.com/zsh-users/zsh-syntax-highlighting) | Real-time command syntax coloring |
+| Catppuccin Mocha | macOS Terminal color theme |
 
 ## Install
 
@@ -39,9 +40,9 @@ source ~/.zshrc
 
 ## Manual steps
 
-- **Nerd Font** — icons in `eza` and starship require a Nerd Font in your terminal.
-  Download from [nerdfonts.com](https://www.nerdfonts.com/font-downloads) and set it in your
-  terminal preferences (e.g. JetBrainsMono Nerd Font).
+- **Terminal theme** — double-click `config/catppuccin-mocha.terminal` to install the color
+  theme, then set it as default in Terminal → Settings → Profiles.
+- **Font** — the theme uses Menlo Regular, which is built into macOS. No install needed.
 
 ## Design
 
